@@ -7,7 +7,8 @@ This demo refactors XXL-JOB for fault-tolerant routing, elastic executor scaling
 
 From my 9+ years experience in task management.
 ## Architecture
-Architecture Diagram
+<img width="819" height="272" alt="image" src="https://github.com/user-attachments/assets/0d780a50-3a55-4088-a12b-f3a5327b9eb8" />
+
 ## Code Sample
 
 See XxlJobConfig.java and DemoJobHandler.java.
